@@ -3,8 +3,8 @@ class Nag < Formula
 
   desc "Things your coding agents are waiting on you for"
   homepage "https://github.com/danielsannn84/nag"
-  url "https://github.com/danielsannn84/nag/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "b3fb92a90e1176021d37b29c3647cdc0d633e2d8f9382f236ddfd722b75ba0ef"
+  url "https://github.com/danielsannn84/nag/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "2c3d300c14ad130a3f00b3ece0eefc1458f7d89d6f2ba4627bb77d49dfa42c5c"
   license "MIT"
 
   depends_on "python@3.13"
@@ -56,6 +56,13 @@ class Nag < Formula
 
   def install
     virtualenv_install_with_resources
+  end
+
+  def caveats
+    <<~EOS
+      To set your name and connect your agent tools (Claude Code, Codex, OpenCode), run:
+        nag setup
+    EOS
   end
 
   test do
