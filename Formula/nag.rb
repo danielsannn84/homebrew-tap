@@ -3,8 +3,8 @@ class Nag < Formula
 
   desc "Things your coding agents are waiting on you for"
   homepage "https://github.com/danielsannn84/nag"
-  url "https://github.com/danielsannn84/nag/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "d61ad2852648e944b18d73724564de9741e0a7e02f5edc5b1a8227eca5194499"
+  url "https://github.com/danielsannn84/nag/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "3799539e48b1140980351548f2f6403b2b61b58803d3e876eb8656ffa4343d35"
   license "MIT"
 
   depends_on "python@3.13"
